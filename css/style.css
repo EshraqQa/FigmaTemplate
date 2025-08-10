@@ -1,0 +1,248 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+    background-color: #101820;
+    line-height: 1.6;
+}
+
+.hero-section {
+    /* width: 1349px; */
+    width: auto;
+    height: 600px;
+    position: relative;
+    background: url('../img/landing.PNG') no-repeat center center/cover;
+    background-attachment: fixed;
+    /* background: linear-gradient(to bottom, rgba(85, 31, 31, 0.5), rgba(0, 0, 0, 0)); */
+
+
+    /* height: 100vh; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f9a826;
+}
+
+.hero-content {
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: 100px;
+}
+
+.hero-content .guide {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 10px;
+    color: #f9a826;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.scroll-down {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+    background-color: #f9a826;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.scroll-down:hover {
+    background-color: #d08e1b;
+}
+
+.content-section {
+    /* position:absolute;
+    z-index: 3; أدنى قيمة */
+
+    /* padding: 50px 100px; */
+    background-color: #101820;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.section-container {
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    display: flex;
+    gap: 5px;
+    padding-left: 202px;
+    padding-right: 256px;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.text-content {
+    flex: 2;
+    width: 400px;
+    /* float: left; */
+    margin-left: 50px;
+    margin-right: 50px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+
+.text-content2 {
+    flex: 2;
+    width: 400px;
+    /* float: left; */
+    margin-left: 50px;
+    margin-right: 0px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.text-content .step {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #f9a826;
+}
+
+.text-content .subtitle {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.text-content h2 {
+    font-size: 2rem;
+    margin-bottom: 27px;
+    /* width: 636px;
+    height: 152px; */
+}
+
+.text-content .description {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.text-content2 h2 {
+    font-size: 2rem;
+    margin-bottom: 27px;
+    /* width: 636px;
+    height: 152px; */
+    padding-right: 300PX;
+    text-align: left;
+
+}
+
+.text-content2 .description {
+    margin-bottom: 20px;
+    padding-right: 150PX;
+    text-align: left;
+
+
+}
+
+
+
+.read-more {
+    text-decoration: none;
+    color: #f9a826;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.read-more:hover {
+    color: #d08e1b;
+}
+
+
+.image-content {
+    /* float: right; */
+    max-width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    .image-content img {
+        max-width: 100%;
+        border-radius: 10px;
+        
+    }
+    
+}
+.image-content img {
+    max-width: 90%;
+    max-height: 600px;
+    border-radius: 10px;
+
+}
+
+
+
+.footer-column {
+    flex: 2;
+    width: 400px;
+    /* float: left; */
+    margin-left: 0px;
+    margin-right: 50px;
+    font-family:'Courier New', Courier, monospace;
+    text-align: left;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-column ul li {
+    margin-bottom: 8px;
+  }
+  
+  .footer-column ul li a {
+    text-decoration: none;
+    color: #aaa;
+    font-size: 0.9rem;
+  }
+  
+  .footer-column ul li a:hover {
+    color: #fff;
+  }
+  
+
+
+
+
